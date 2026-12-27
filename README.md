@@ -19,7 +19,7 @@ We introduce POIROT, a novel hierarchical reasoning architecture designed to sig
   Object-Level Discovery: Shifts the paradigm from noise-susceptible, coarse frame-level perception to continuous entity tracking.
 
   Fine-Grained Anchoring: By outputting precise coordinate traces ([ymin, xmin, ymax, xmax]), the model effectively filters out redundant visual background noise and anchors its logic to physical reality.
-* **Observe-Think-Action (O-T-A) Workflow:**
+* **Observe-Think-Action Workflow:**
   Formulates video reasoning as a multi-turn, proactive "detective-style" interaction loop.
 * **SG-GDPO Reinforcement Learning:**
   A multi-dimensional RL framework based on the GDPO algorithm that integrates dense perceptual rewards:
